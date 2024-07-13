@@ -3,5 +3,6 @@
   "only_Gender": 0.540853811824872,
   "only_Age": 0.7051932936071729,
   "only_Driving_License": 0.5006443265468898,
-  "only_Region_Code": 0.62623337790436
+  "only_Region_Code": 0.62623337790436,
+  "only_Previously_Insured": 0.7632522558908477
 }
