@@ -5,5 +5,6 @@
   "only_Driving_License": 0.5006443265468898,
   "only_Region_Code": 0.62623337790436,
   "only_Previously_Insured": 0.7632522558908477,
-  "only_Vehicle_Age": 0.6796085098274829
+  "only_Vehicle_Age": 0.6796085098274829,
+  "only_Vehicle_Damage": 0.7743720590057074
 }
