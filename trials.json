@@ -6,5 +6,6 @@
   "only_Region_Code": 0.62623337790436,
   "only_Previously_Insured": 0.7632522558908477,
   "only_Vehicle_Age": 0.6796085098274829,
-  "only_Vehicle_Damage": 0.7743720590057074
+  "only_Vehicle_Damage": 0.7743720590057074,
+  "only_Annual_Premium": 0.568483887987738
 }
