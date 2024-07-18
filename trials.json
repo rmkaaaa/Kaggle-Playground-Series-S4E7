@@ -9,5 +9,6 @@
   "only_Vehicle_Damage": 0.7743720590057074,
   "only_Annual_Premium": 0.568483887987738,
   "only_Policy_Sales_Channel": 0.7195162649392453,
-  "only_Vintage": 0.5575485724709064
+  "only_Vintage": 0.5575485724709064,
+  "logit": 0.814840805624576
 }
